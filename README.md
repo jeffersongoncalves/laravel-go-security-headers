@@ -2,6 +2,10 @@
 
 # Laravel Go Security Headers
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-security-headers?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-security-headers/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-security-headers/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-security-headers/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-security-headers?style=flat-square)](LICENSE.md)
+
 Baseline security headers for [Laravel for Go](https://laravel.com/go): a strict **Content Security Policy** with a per-request **nonce**, **HSTS** over HTTPS, and the usual hardening headers.
 
 Go port of [jeffersongoncalves/laravel-security-headers](https://github.com/jeffersongoncalves/laravel-security-headers).
